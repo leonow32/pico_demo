@@ -13,7 +13,7 @@
 	
 	// Console config
 	#define CONSOLE_USE						true			// Should a command-line task be launched automatically upon system startup
-	#define CONSOLE_TASK_PERIOD_MS			20				// Time between console task execution
+	#define CONSOLE_TASK_PERIOD_MS			100				// Time between console task execution
 	#define CONSOLE_COMMAND_LENGTH			250				// Size of the command buffer in RAM
 	#define CONSOLE_MAX_ARGC				11				// Max count of arguments, including command name
 	#define CONSOLE_USE_AUTH				true			// Enable the second list of commands, available after prior authentication
