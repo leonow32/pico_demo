@@ -111,17 +111,17 @@ int main() {
 	// LOGI("Information (green)");
 	// LOGD("Debug (white)");
 
-	// task_add(sleep_1ms_task,   1000);
-	// task_add(sleep_2ms_task,   500);
-	// task_add(sleep_5ms_task,   200);
-	// task_add(sleep_10ms_task,  100);
-	// task_add(sleep_20ms_task,  50);
-	// task_add(sleep_50ms_task,  20);
-	// task_add(sleep_100ms_task, 10);
-	// task_add(sleep_200ms_task, 5);
-	// task_add(sleep_500ms_task, 2);
+	task_add(sleep_1ms_task,   1000);
+	task_add(sleep_2ms_task,   500);
+	task_add(sleep_5ms_task,   200);
+	task_add(sleep_10ms_task,  100);
+	task_add(sleep_20ms_task,  50);
+	task_add(sleep_50ms_task,  20);
+	task_add(sleep_100ms_task, 10);
+	task_add(sleep_200ms_task, 5);
+	task_add(sleep_500ms_task, 2);
 
-	task_add(hello_task, 1000);
+	// task_add(hello_task, 1000);
 	// task_add(clock_task, 10000);
 	// task_add(display_task, 20);
 	// task_add(sensor_task, 100);
