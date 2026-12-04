@@ -1,3 +1,6 @@
+#ifndef GENERAL_CONFIG_H_
+#define GENERAL_CONFIG_H_
+
 // Product selection
 #define PRODUCT_DEMO						1
 
@@ -7,4 +10,6 @@
 	#define COMPONENT_CIPHER_AES128			1
 	#define COMPONENT_CIPHER_SBOX			1
 	#define COMPONENT_TOOLS_RP				1
+#endif
+
 #endif

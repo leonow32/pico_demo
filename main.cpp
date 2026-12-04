@@ -18,18 +18,13 @@
 	#include "tools_rp/tools_rp.h"
 #endif
 
-#define GENERATE_SLEEP_TASK(name)     \
-	void name(run_mode_t run_mode) {  \
-		switch(run_mode) {            \
-			case os_run:              \
-				sleep_ms(1);          \
-				break;                \
-                                      \
-			case os_id:               \
-				task_name = __func__; \
-				break;                \
-		}                             \
-	}                                 \
+#define GENERATE_SLEEP_TASK(name)    \
+	void name(run_mode_t run_mode) { \
+		if(run_mode == run_mode)     \
+			sleep_ms(1);             \
+		else if(run_mode == os_id)   \
+			task_name = __func__;    \
+	}                                \
 
 GENERATE_SLEEP_TASK(sleep_1ms_task);
 GENERATE_SLEEP_TASK(sleep_2ms_task);

@@ -50,6 +50,7 @@ add_executable(rp_ucosmos
 
     "uCosmos/commands.cpp"
     "uCosmos/console.cpp"
+    "uCosmos/hal.cpp"
     "uCosmos/task.cpp"
     "uCosmos/uCosmos.cpp"
 )
