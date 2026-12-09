@@ -116,7 +116,7 @@ int main() {
 	// task_add(sleep_200ms_task, 5);
 	// task_add(sleep_500ms_task, 2);
 
-	// task_add(hello_task, 1000);
+	task_add(hello_task, 1000);
 	// task_add(clock_task, 10000);
 	// task_add(display_task, 20);
 	// task_add(sensor_task, 100);
